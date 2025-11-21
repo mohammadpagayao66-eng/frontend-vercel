@@ -1,0 +1,18 @@
+{
+  "name": "pagayaostore-frontend",
+  "version": "1.0.0",
+  "description": "Pagayao Store - Amazon Prime themed e-commerce frontend",
+  "private": true,
+  "scripts": {
+    "dev": "echo 'Open index.html in your browser or use live-server'",
+    "build": "echo 'Static site - no build needed'",
+    "start": "echo 'Frontend is static - deploy to Vercel'"
+  },
+  "keywords": [
+    "ecommerce",
+    "amazon-prime",
+    "pagayao"
+  ],
+  "author": "Pagayao",
+  "license": "MIT"
+}
